@@ -83,3 +83,6 @@ Embarking on aluminum brazing with Hobart 770206 Brazing Rods could serve as a f
 
 **USB to RC Servo PWM Controller -** Having done this like 10 million times; instead of building / programming a pwm controller, lets just buy one.  This one looks good: https://www.amazon.com/Tester-Controller-Over-Current-Protection-Channel/dp/B0CL48P63M, 32 channels.  
 
+![61obSVmgjDL _AC_SL1200_](https://github.com/Ruphobia/RobotFun/assets/11181242/e9dfe27a-63f0-4366-a958-f11460f920c8)
+
+
