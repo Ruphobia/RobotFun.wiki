@@ -73,3 +73,13 @@ By adopting a dual-sensor strategy, the robot's navigation system is significant
 
 ![optical_flow_sensor](https://github.com/Ruphobia/RobotFun/assets/11181242/092e8a0f-6af2-47a1-9759-c19f941b202f)
 
+**Chassis fabrication, aluminum brazing -** Exploring the potential of aluminum brazing for projects presents an exciting opportunity to delve into a useful and versatile metal-joining technique. Brazing aluminum allows for creating strong, durable bonds between aluminum parts without melting the base metals, making it an excellent method for various applications.
+
+After conducting some research into suitable materials for beginning this journey, the Hobart 770206 Brazing Rod has emerged as a promising starting point. These brazing rods are well-regarded for their ease of use and effectiveness in joining aluminum, offering a good balance between workability and strength in the resulting joints.
+
+The Hobart 770206 rods are designed for use in a process that requires a lower melting point than the base aluminum materials, thereby minimizing the risk of warping or damaging the parts being joined. This feature is particularly beneficial for hobbyists and professionals alike, as it allows for precise control over the brazing process, ensuring high-quality finishes and strong bonds.
+
+Embarking on aluminum brazing with Hobart 770206 Brazing Rods could serve as a foundational step towards mastering this metal-joining technique. It opens up possibilities for creative and structural projects, from crafting custom parts to repairing aluminum items. The ability to braze aluminum effectively not only expands one's metalworking skills but also enhances the versatility of projects one can undertake.
+
+**USB to RC Servo PWM Controller -** Having done this like 10 million times; instead of building / programming a pwm controller, lets just buy one.  This one looks good: https://www.amazon.com/Tester-Controller-Over-Current-Protection-Channel/dp/B0CL48P63M, 32 channels.  
+
