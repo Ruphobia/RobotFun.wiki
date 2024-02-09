@@ -19,6 +19,7 @@
 * PC CPU - 4x Intel Xeon E5-4650 v2 SR1AG 10 Cores 2.4GHz 95W LGA2011
 * PC GPU - 2X Q0E21A HPE NVIDIA Tesla P100 16GB (AI GPU)
 * PC GPU - PNY GeForce® GTX 1650 4GB GDDR6 VERTO Dual Fan Graphics Card (Display GPU)
+* PC External GPU Setup - HP 1200W ETH ASICS Bitcoin Crypto Mining Power Supply w/ Breakout Board / Cables
 * PC NVME Drive - AMPCOM M.2 M Key Nvme SSD to PCI-e 4.0 Adapter
 * PC NVME Drive - SAMSUNG 970 EVO Plus SSD 2TB
 * PC Sound card - Padarsey PCIe Sound Card, 5.1 Internal Sound Card
@@ -29,8 +30,45 @@
 
 ### Research
 
-* Mobility - Explored a differential steering concept using E-Skateboard trucks with hub motor wheels.  The motors are built into the skateboard wheel;  The truck has a square feature to keep the motor side stationary, should be able to handle heavy loads.  Available products are in the 250W to 300W per motor/wheel range and appear to be 3 phase motors with hall effect feedback.  It appears that a standard 3 phase RC car electronic speed controller (ESC) can be used to work with these motors.  The hub motors can work from 24V to 36V range.  Skateboard trucks are designed to tilt for steering, however, it should be possible to tighten the suspension to reduce this tilt and possible replace the rubber bushing with metal spacers to remove this tilt all together, experimentation is required.
+**Mobility -** In an exploration of the differential steering concept, the focus was on utilizing e-skateboard trucks equipped with hub motor wheels. These motors are ingeniously integrated into the wheels themselves, ensuring a compact and efficient design. The trucks are engineered with a square feature that effectively keeps the motor side stationary, indicating their capability to support heavy loads effectively.
 
-* Mobility, Stair climbing - Found a stair cleaning robot called sTetro; This concept is interesting as it is capable of climbing stairs without legs and uses mechanum wheels.  Combining E-Skateboard wheels with this technique should work on shallow home stairs, the mechanum wheels are nice, however, the side by side motion isn't a requirement and they look like they would shred your carpet.  Rather than the entire front and rear of the robot moving up and down like sTetro, lets experiment with using a T shaped chassis and just moving the trucks up and down;  this should provide more internal space for the massive compute hardware selected.  Need to identify a simple mechanism for raising and lowering the front and rear trucks.
+The hub motors identified for this application fall within the power range of 250W to 300W per motor/wheel, showcasing their robustness. They are characterized as 3-phase motors equipped with Hall effect sensors for feedback, which suggests precision in control and feedback mechanisms. It has been determined that standard 3-phase RC car electronic speed controllers (ESCs) are compatible with these motors, providing a feasible control solution.
 
-* 
+Operating voltage for these hub motors spans from 24V to 36V, offering flexibility in power supply and system design. While skateboard trucks are traditionally designed to tilt to enable steering, this feature presents a challenge for differential steering applications. However, it's proposed that by tightening the suspension, the tilt can be significantly reduced. Further modifications, such as replacing the rubber bushings with metal spacers, could potentially eliminate the tilt entirely. Such alterations would require thorough experimentation to determine their effectiveness and impact on the steering mechanism's performance.
+
+This investigation underscores the potential of adapting e-skateboard components for innovative uses in robotics and automated systems, particularly in the realm of differential steering mechanisms.
+
+![dual_hub_e-skateboard_trucks](https://github.com/Ruphobia/RobotFun/assets/11181242/5d1c3ac8-eb1b-4532-a2c2-514d66af148a)
+
+
+
+**Mobility, Stair climbing -** A fascinating stair-cleaning robot, named sTetro, was discovered, notable for its ability to ascend stairs without the use of legs, instead utilizing Mecanum wheels for mobility. This concept presents a unique approach to navigating staircases, which could potentially be adapted for home use, particularly on shallow stairs. While Mecanum wheels offer advantageous maneuverability, including the ability to move sideways, their practicality for home environments is questioned due to concerns they might damage or wear down carpeting excessively.
+
+In an effort to refine this concept, it is proposed to experiment with a design that incorporates e-skateboard wheels, which are believed to be more suitable for typical home staircases. To address the limitations of the sTetro's design, which requires the entire front and rear of the robot to move up and down, a new approach is suggested: employing a T-shaped chassis. This design would allow only the trucks to be raised and lowered, potentially simplifying the mechanism and providing additional internal space. Such space could be invaluable for accommodating the substantial computational hardware intended for this project.
+
+The next step in this exploration involves identifying a straightforward yet effective mechanism for the elevation and reduction of the front and rear trucks. This mechanism is crucial for navigating stairs efficiently while maintaining the robot's compact form and maximizing its internal capacity for technological components.
+
+![stair_climbing_robot](https://github.com/Ruphobia/RobotFun/assets/11181242/05d3d4af-6c54-441c-9f83-3345653cebbe)
+
+
+**Navigation, Optical flow sensor for encoders -** In exploring optical flow sensors, several cost-effective options have been identified that operate efficiently from distances as low as 80mm above the ground. This suggests these sensors are designed for aerial vehicles to enhance navigation capabilities in drones and similar devices.
+
+The idea proposed for ground-based robotics involves implementing two optical flow sensors positioned near the center-left and right wheels. This setup is intended to capture comprehensive movement data, including linear translations in the X and Y directions as well as rotational (yaw) movements. Using two sensors allows for the measurement of movement across all three axes with the following conceptual formulas:
+
+    Translation in X and Y Directions: Use the average outputs from both sensors, assuming they provide vector components for these directions.
+
+    Rotation (Yaw Movement): Calculate the yaw (theta) using the difference in displacement readings from the two sensors, considering the known distance between them. The formula for calculating yaw is:
+
+theta = arctan(delta d / L)
+
+Where:
+
+    delta d represents the difference in displacement readings from the two sensors.
+    L is the distance between the sensors.
+
+This method assumes the difference in displacement (delta d) correlates with the robot's rotational angle (theta), with L being the baseline distance between the sensors. The calculations for X and Y translations directly use the outputs from the sensors, which typically include displacement vectors in these planes.
+
+By adopting a dual-sensor strategy, the robot's navigation system is significantly enhanced, providing precise tracking of its position and orientation. This approach opens the way for more complex and efficient navigation algorithms that leverage detailed movement data.
+
+![optical_flow_sensor](https://github.com/Ruphobia/RobotFun/assets/11181242/092e8a0f-6af2-47a1-9759-c19f941b202f)
+
