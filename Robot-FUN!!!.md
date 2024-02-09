@@ -10,6 +10,7 @@
 1. Basic mobility
 1. Advanced mobility, stair climbing
 1. Pre-action 3D simulation
+1. Carry heavy stuff up and down the stairs using simple voice commands
  
 
 ### Purchased Hardware
